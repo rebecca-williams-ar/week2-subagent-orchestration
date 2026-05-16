@@ -2,3 +2,4 @@
 audit.log
 __pycache__/
 *.pyc
+SECURITY_RULES.md
